@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/philosophy",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "White Devil",
+      "hasCanvas": false,
+      "bodyTextLen": 699,
+      "bodyTextHash": "1a5477239bb0debaf839ef7bd4ef2c5a51c14af07fe4b7f7afa7143ea190d37b",
+      "bodyTextPrefix": "WHITE DEVIL ENTRANCE IDENTITY ORIGIN PHILOSOPHY MIND EMPIRE LEGA",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/philosophy.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "White Devil",
+      "hasCanvas": false,
+      "bodyTextLen": 637,
+      "bodyTextHash": "cec80c12a1db0f4e52c1f59ac96461b54f9422427a246059c3d5ae8d51c5a89f",
+      "bodyTextPrefix": "WHITE DEVIL 04 — THE PHILOSOPHY Control your mind. Control your ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/philosophy-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/philosophy.json"
+}

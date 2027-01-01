@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/empire",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "White Devil",
+      "hasCanvas": false,
+      "bodyTextLen": 1468,
+      "bodyTextHash": "2946abcb05f27e98921874beb007fc72354540e6692747238060db4c07d744de",
+      "bodyTextPrefix": "WHITE DEVIL ENTRANCE IDENTITY ORIGIN PHILOSOPHY MIND EMPIRE LEGA",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/empire.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "White Devil",
+      "hasCanvas": false,
+      "bodyTextLen": 1406,
+      "bodyTextHash": "f72df52235327ffce2672a2d97dd34f1b3da11436befaba5b2ba813644ec298d",
+      "bodyTextPrefix": "WHITE DEVIL 06 — THE EMPIRE An empire is not built by one person",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/empire-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/empire.json"
+}

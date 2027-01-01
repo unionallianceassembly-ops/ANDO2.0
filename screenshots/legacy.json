@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/legacy",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "White Devil",
+      "hasCanvas": false,
+      "bodyTextLen": 1305,
+      "bodyTextHash": "aa6e8c950f22f6215141d132193a74b28257f7d1c28a16438ed296cb358e6792",
+      "bodyTextPrefix": "WHITE DEVIL ENTRANCE IDENTITY ORIGIN PHILOSOPHY MIND EMPIRE LEGA",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/legacy.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "White Devil",
+      "hasCanvas": false,
+      "bodyTextLen": 1243,
+      "bodyTextHash": "2fd1c010c5f6e3e047c5dd08f3ef7dc1b27de0176d0bf81fd2278ed3a8fb1b52",
+      "bodyTextPrefix": "WHITE DEVIL 07 — THE LEGACY Build. Learn. Lead. Create. Leave so",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/legacy-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/legacy.json"
+}

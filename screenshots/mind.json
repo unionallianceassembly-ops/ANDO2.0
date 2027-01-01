@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/mind",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "White Devil",
+      "hasCanvas": false,
+      "bodyTextLen": 274,
+      "bodyTextHash": "1682d7b54fe982f490e4a449d571f49a982c28347a5e254eb0a1195ad9a1e919",
+      "bodyTextPrefix": "WHITE DEVIL ENTRANCE IDENTITY ORIGIN PHILOSOPHY MIND EMPIRE LEGA",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/mind.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "White Devil",
+      "hasCanvas": false,
+      "bodyTextLen": 212,
+      "bodyTextHash": "72e1010f2fdb696c0abc3ec4e0ccd203d7ac8365fffd914c5d2158ba0eadb7ef",
+      "bodyTextPrefix": "WHITE DEVIL 05 — THE MIND Psychological architecture Select any ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/mind-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/mind.json"
+}

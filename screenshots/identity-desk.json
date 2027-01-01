@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/identity",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "White Devil",
+      "hasCanvas": false,
+      "bodyTextLen": 920,
+      "bodyTextHash": "f72558e3463b4cc38761b3ab5032031fbef5eb7a2fe8e66cd71dd25317a55cd1",
+      "bodyTextPrefix": "WHITE DEVIL ENTRANCE IDENTITY ORIGIN PHILOSOPHY MIND EMPIRE LEGA",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/identity-desk.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "White Devil",
+      "hasCanvas": false,
+      "bodyTextLen": 846,
+      "bodyTextHash": "b78e134650e64f730691dfd2e0eef8f8320ac68a9ee9963474ac0836ec4afae7",
+      "bodyTextPrefix": "WHITE DEVIL 02 — THE IDENTITY White Devil is not a monster. He i",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/identity-desk-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/identity-desk.json"
+}

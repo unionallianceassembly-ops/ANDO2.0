@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/reveal",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "White Devil",
+      "hasCanvas": false,
+      "bodyTextLen": 303,
+      "bodyTextHash": "5379cc223c4fe99ee973b3bdc2a7d0ad090f4c6896d229d16d4784340ab7db8e",
+      "bodyTextPrefix": "WHITE DEVIL ENTRANCE IDENTITY ORIGIN PHILOSOPHY MIND EMPIRE LEGA",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/reveal.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "White Devil",
+      "hasCanvas": false,
+      "bodyTextLen": 241,
+      "bodyTextHash": "2a4aeebb0a81f525494788721ec7373174dfffb45b3eb224f1de8ff4286d055e",
+      "bodyTextPrefix": "WHITE DEVIL 08 — THE REVEAL WHITE DEVIL HARSH The character was ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/reveal-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/reveal.json"
+}
